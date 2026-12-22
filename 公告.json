@@ -41,6 +41,16 @@
       "important": false,
       "requiresConfirmation": false,
       "pre": false
+    },
+    {
+      "title": "关于怪猎模型的相关问题",
+      "content": "目前如果你想要自行提交模型，可以选择[点此处查看手册](https:\/\/github.com\/WhiteFatalisx\/Model\/blob\/main\/monster-models%2FCONTRIBUTING_AI.md)将该文件递交给 AI 并附带解包怪物文件即可",
+      "time": "2026-12-23 00:40",
+      "type": "通知",
+      "pinned": false,
+      "important": false,
+      "requiresConfirmation": false,
+      "pre": false
     }
   ]
 }
