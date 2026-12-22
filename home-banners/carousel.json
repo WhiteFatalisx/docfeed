@@ -1,0 +1,31 @@
+{
+  "banners": [
+    {
+      "id": "banner-30bade89-c044-4592-baf9-1e4112ffb4b1",
+      "image": "img-180c1dc1-abed-4d19-ad73-0f6d3de94ee2.webp",
+      "title": "欢迎使用本软件",
+      "summary": "暂无轮播图",
+      "action": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "banner-56f42b07-1ef0-45cf-b98a-9f24a0e8a41c",
+      "image": "img-4ba82f09-aa3f-4241-bda7-eadfea92f792.webp",
+      "title": "轮播图2",
+      "summary": "无",
+      "action": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "banner-4012dc89-7db8-4da1-ac0a-1865ce984ed5",
+      "image": "img-45477de7-916e-425c-b215-6a21d9e287e3.webp",
+      "title": "轮播图3",
+      "summary": "无",
+      "action": {
+        "type": "none"
+      }
+    }
+  ]
+}
