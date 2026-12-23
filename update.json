@@ -1,16 +1,23 @@
 {
   "packages": {
     "app.valstrax.box": {
-      "versionName": "26.12.22.28",
-      "buildCode": 369,
+      "versionName": "26.12.23.30",
+      "buildCode": 399,
       "publishedAt": "2026-12-18T02:23:04+08:00",
       "changes": [
-        "修复溟波龙自发光问题"
+        "新增姿势控制",
+        "新增光源控制",
+        "新增视线跟随",
+        "新增本地导入",
+        "新增变种切换",
+        "新增测试场地",
+        "修复几个模型 bug",
+        "还有更多自行探寻"
       ],
-      "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/docfeed\/releases\/download\/v26.12.22.28\/Valstrax-26.12.22.28.apk",
+      "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/docfeed\/releases\/download\/v26.12.23.30\/Valstrax-26.12.23.30.apk",
       "forceUpdate": true,
       "autoCheck": true,
-      "updatedAt": "2026-12-22 22:13",
+      "updatedAt": "2026-12-23 21:27",
       "history": [
         {
           "versionName": "26.12.18.4",
@@ -98,9 +105,21 @@
           "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/docfeed\/releases\/download\/v26.12.22.26\/Valstrax-26.12.22.26.apk",
           "forceUpdate": true,
           "autoCheck": true
+        },
+        {
+          "versionName": "26.12.22.28",
+          "buildCode": 369,
+          "updatedAt": "2026-12-22 22:13",
+          "changes": [
+            "修复溟波龙自发光问题"
+          ],
+          "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/docfeed\/releases\/download\/v26.12.22.28\/Valstrax-26.12.22.28.apk",
+          "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/docfeed\/releases\/download\/v26.12.22.28\/Valstrax-26.12.22.28.apk",
+          "forceUpdate": true,
+          "autoCheck": true
         }
       ],
-      "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/docfeed\/releases\/download\/v26.12.22.28\/Valstrax-26.12.22.28.apk"
+      "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/docfeed\/releases\/download\/v26.12.23.30\/Valstrax-26.12.23.30.apk"
     }
   }
 }
