@@ -1,24 +1,17 @@
 {
   "packages": {
     "app.valstrax.box": {
-      "versionName": "26.12.23.30",
-      "buildCode": 399,
+      "versionName": "26.12.24.1",
+      "buildCode": 401,
       "publishedAt": "2026-12-18T02:23:04+08:00",
       "changes": [
-        "新增姿势控制",
-        "新增光源控制",
-        "新增视线跟随",
-        "新增本地导入",
-        "新增变种切换",
-        "新增测试场地",
-        "新增倍速功能",
-        "修复几个模型 bug",
-        "还有更多自行探寻"
+        "优化检索",
+        "优化界面逻辑"
       ],
-      "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/docfeed\/releases\/download\/v26.12.23.30\/Valstrax-26.12.23.30.apk",
+      "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/docfeed\/releases\/download\/v26.12.24.1\/Valstrax-26.12.24.1.apk",
       "forceUpdate": true,
       "autoCheck": true,
-      "updatedAt": "2026-12-23 21:27",
+      "updatedAt": "2026-12-24 10:14",
       "history": [
         {
           "versionName": "26.12.18.4",
@@ -118,9 +111,29 @@
           "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/docfeed\/releases\/download\/v26.12.22.28\/Valstrax-26.12.22.28.apk",
           "forceUpdate": true,
           "autoCheck": true
+        },
+        {
+          "versionName": "26.12.23.30",
+          "buildCode": 399,
+          "updatedAt": "2026-12-23 21:27",
+          "changes": [
+            "新增姿势控制",
+            "新增光源控制",
+            "新增视线跟随",
+            "新增本地导入",
+            "新增变种切换",
+            "新增测试场地",
+            "新增倍速功能",
+            "修复几个模型 bug",
+            "还有更多自行探寻"
+          ],
+          "downloadUrl": "https:\/\/github.com\/WhiteFatalisx\/docfeed\/releases\/download\/v26.12.23.30\/Valstrax-26.12.23.30.apk",
+          "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/docfeed\/releases\/download\/v26.12.23.30\/Valstrax-26.12.23.30.apk",
+          "forceUpdate": true,
+          "autoCheck": true
         }
       ],
-      "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/docfeed\/releases\/download\/v26.12.23.30\/Valstrax-26.12.23.30.apk"
+      "apkUrl": "https:\/\/github.com\/WhiteFatalisx\/docfeed\/releases\/download\/v26.12.24.1\/Valstrax-26.12.24.1.apk"
     }
   }
 }
