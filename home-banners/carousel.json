@@ -26,6 +26,15 @@
       "action": {
         "type": "none"
       }
+    },
+    {
+      "id": "banner-7a7e3158-f251-4549-8e1e-25f80ff91438",
+      "image": "img-0aa2c689-bd7d-4d26-ab9a-95881c2b6e45.webp",
+      "title": "无",
+      "summary": "",
+      "action": {
+        "type": "none"
+      }
     }
   ]
 }
